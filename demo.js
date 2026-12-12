@@ -1,0 +1,2 @@
+// Démo facultative : une fois les deux reliés, collez ceci dans la console du navigateur.
+(async()=>{for(const[kind,data]of[['regle',{titre:'Message du matin',pour:'deux',freq:'quotidienne',points:'5'}],['mission',{titre:'Préparer une attention',pour:'deux',freq:'ponctuelle',points:'15'}],['recompense',{titre:'Soirée au choix',points:'50'}]])await db.from('items').insert({couple_id:couple.id,author:me.id,kind,data,ok:[me.id]});load()})();

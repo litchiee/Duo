@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Duo"><link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="manifest.json"><title>Duo</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f4f2;--c:#fff;--t:#222226;--m:#6d6c73;--l:#e1e0dd;--a:#8d7ba8;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0c0e;--c:#19191d;--t:#eeede9;--m:#98979f;--l:#2c2c32}}
+:root[data-th=light]{--bg:#f4f4f2;--c:#fff;--t:#222226;--m:#6d6c73;--l:#e1e0dd;color-scheme:light}:root[data-th=dark]{--bg:#0c0c0e;--c:#19191d;--t:#eeede9;--m:#98979f;--l:#2c2c32;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.5 Figtree,system-ui}
+main{max-width:520px;margin:auto;padding:calc(20px + env(safe-area-inset-top)) 16px 110px}h1,h2,b.n{font-family:Marcellus,serif;font-weight:400}
+.card{background:var(--c);border:1px solid var(--l);border-radius:14px;padding:14px;margin:10px 0}small{color:var(--m);display:block}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit;background:var(--c);border:1px solid var(--l);border-radius:10px;padding:9px 12px}
+input,select,textarea{width:100%;margin:4px 0}button{cursor:pointer;margin:4px 4px 0 0}button.p{border-color:var(--a);background:color-mix(in srgb,var(--a) 22%,var(--c))}
+.duo{display:grid;grid-template-columns:1fr 1fr;text-align:center}.duo>div{padding:18px 6px}.duo>div+div{border-left:1px solid var(--l)}.duo b{font-size:44px;display:block}.dom{box-shadow:inset 0 3px var(--a)}
+#sw{display:block;margin:-6px auto 10px;border-radius:99px;padding:14px 28px}
+nav{position:fixed;bottom:0;inset-inline:0;display:flex;background:var(--c);border-top:1px solid var(--l);padding:4px 2px env(safe-area-inset-bottom)}nav button{flex:1;border:0;margin:0;padding:12px 0;font-size:12px;color:var(--m)}nav button.on{color:var(--t);box-shadow:inset 0 2px var(--a)}
+</style><main id="app">Chargement…</main><nav id="nav"></nav>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="config.js"></script><script src="app.js"></script></html>

@@ -1,0 +1,1 @@
+const SUPABASE_URL='https://VOTRE-PROJET.supabase.co', SUPABASE_KEY='VOTRE_CLE_ANON';
